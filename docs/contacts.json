@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-03T16:08:57.068136-07:00",
+  "generated_at": "2026-08-03T20:35:31.758897-07:00",
   "sources": [
     "/root/obsidian/David OS/02 Network",
     "/root/data/linkedin-archive/processed/connections_enriched.csv"
@@ -127,7 +127,7 @@
       ],
       "related": [
         "Alpha Infra - CRM and Relationship Intelligence",
-        "Dipesh",
+        "Dipesh Shah",
         "Personal CRM Home",
         "Stockbridge - Technology Services Agreement Review - 2026-08-01"
       ],
@@ -317,8 +317,8 @@
       "priority": 28
     },
     {
-      "id": "dipesh",
-      "name": "Dipesh",
+      "id": "dipesh-shah",
+      "name": "Dipesh Shah",
       "company": "Stockbridge",
       "role": "Chief Technology Officer",
       "title": "Chief Technology Officer \u00b7 Stockbridge",
@@ -330,8 +330,8 @@
       "connected_on": "06 Aug 2025",
       "linkedin_url": "https://www.linkedin.com/in/dipesh-k-shah-5801b52",
       "has_note": true,
-      "note_path": "/root/obsidian/David OS/02 Network/Dipesh.md",
-      "note_rel": "02 Network/Dipesh.md",
+      "note_path": "/root/obsidian/David OS/02 Network/Dipesh Shah.md",
+      "note_rel": "02 Network/Dipesh Shah.md",
       "relationship": "Stockbridge colleague / relationship relevant to David's career decision-making.",
       "background": "",
       "opportunity": "",
@@ -346,7 +346,7 @@
         }
       ],
       "related": [],
-      "note_text": "# Dipesh\n\n## Context\nStockbridge colleague / relationship relevant to David's career decision-making.\n\n## Notes\n- 2026-07-13: David talked more with Dipesh about the future of Stockbridge.\n- Dipesh wants David to stay and thinks there is a future at Stockbridge with opportunities for him.\n\n## Relevance\n- Important voice in the stay/leave / career-transition decision.\n- Useful to compare Dipesh's view of Stockbridge opportunities with David's AI consulting / freelance direction.",
+      "note_text": "# Dipesh Shah\n\n## Context\nStockbridge colleague / relationship relevant to David's career decision-making.\n\n## Notes\n- 2026-07-13: David talked more with Dipesh about the future of Stockbridge.\n- Dipesh wants David to stay and thinks there is a future at Stockbridge with opportunities for him.\n\n## Relevance\n- Important voice in the stay/leave / career-transition decision.\n- Useful to compare Dipesh's view of Stockbridge opportunities with David's AI consulting / freelance direction.",
       "priority": 28
     },
     {
